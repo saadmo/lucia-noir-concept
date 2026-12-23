@@ -7,20 +7,20 @@
 <meta name="theme-color" content="#0D0B08">
 <link rel="icon" href="../assets/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<title>About Us — LUCIA</title>
-<meta name="description" content="Inspired by the Caribbean. Defined by possibility.">
+<title>About Us — LUCIA | Modern Caribbean Dining, Los Angeles</title>
+<meta name="description" content="Rooted in the islands. Made in Los Angeles. LUCIA is a modern Caribbean restaurant on Fairfax Avenue, opened in May 2025.">
 <link rel="canonical" href="https://lucia-noir-concept-saadmos-projects.vercel.app/about/">
 <meta property="og:type" content="restaurant">
-<meta property="og:title" content="About Us — LUCIA">
-<meta property="og:description" content="Inspired by the Caribbean. Defined by possibility.">
+<meta property="og:title" content="About Us — LUCIA | Modern Caribbean Dining, Los Angeles">
+<meta property="og:description" content="Rooted in the islands. Made in Los Angeles. LUCIA is a modern Caribbean restaurant on Fairfax Avenue, opened in May 2025.">
 <meta property="og:url" content="https://lucia-noir-concept-saadmos-projects.vercel.app/about/">
 <meta property="og:image" content="https://lucia-noir-concept-saadmos-projects.vercel.app/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/jpeg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Us — LUCIA">
-<meta name="twitter:description" content="Inspired by the Caribbean. Defined by possibility.">
+<meta name="twitter:title" content="About Us — LUCIA | Modern Caribbean Dining, Los Angeles">
+<meta name="twitter:description" content="Rooted in the islands. Made in Los Angeles. LUCIA is a modern Caribbean restaurant on Fairfax Avenue, opened in May 2025.">
 <meta name="twitter:image" content="https://lucia-noir-concept-saadmos-projects.vercel.app/assets/og-image.jpg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Restaurant","name":"LUCIA","servesCuisine":"Afro-Caribbean","priceRange":"$$$","url":"https://lucia-noir-concept-saadmos-projects.vercel.app/about/","telephone":"+1-213-800-0048","address":{"@type":"PostalAddress","streetAddress":"351 N Fairfax Ave","addressLocality":"Los Angeles","addressRegion":"CA","postalCode":"90036","addressCountry":"US"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"18:00","closes":"24:00"},"acceptsReservations":true,"geo":{"@type":"GeoCoordinates","latitude":34.07766,"longitude":-118.3616},"menu":"https://lucia-noir-concept-saadmos-projects.vercel.app/menus/","hasMenu":"https://lucia-noir-concept-saadmos-projects.vercel.app/menus/","potentialAction":{"@type":"ReserveAction","target":"https://resy.com/cities/los-angeles-ca/venues/lucia-ca"}}
@@ -171,16 +171,21 @@ body.menu-open .menu-toggle{display:none}
 .about-sec p{max-width:var(--measure);font-size:17px;line-height:1.65}
 .about-sec p + p{margin-top:12px}
 .about-sec .visit-actions{margin-top:8px}
-/* Image placeholder: marks where an approved photo will go */
+.about-sec blockquote{margin:24px 0;max-width:var(--measure)}
+.about-sec blockquote p{font-family:var(--font-display);font-style:italic;font-weight:300;font-size:clamp(20px,4.6vw,26px);line-height:1.45}
+.about-sec blockquote cite{display:block;margin-top:12px;font-family:var(--font-label);font-style:normal;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(13,11,8,.6);font-weight:600}
+/* Section photo in the former placeholder box (16/9, max 720px) */
 .img-ph{margin:0 0 32px}
-.img-ph-box{aspect-ratio:16/9;max-width:720px;margin-inline:auto;display:flex;align-items:center;justify-content:center;background:rgba(13,11,8,.05);border:1px dashed rgba(120,95,43,.6);border-radius:16px}
-.img-ph-box span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:rgba(13,11,8,.5)}
+.img-ph-box{aspect-ratio:16/9;max-width:720px;margin-inline:auto;overflow:hidden;border-radius:16px}
+.img-ph-box picture{display:block;width:100%;height:100%}
+.img-ph-box img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* ============ PAGE FOOTER (About Us only) ============
    Noir footer carrying the practical info (address, hours, age,
    phone, email) that used to sit as a label in the intro band. */
 .site-footer{border-top:1px solid var(--line-d);padding:44px 0 52px}
 .site-footer .foot-addr{font-family:var(--font-display);font-weight:400;font-size:22px;line-height:1.35}
+.site-footer .foot-tagline{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:18px;line-height:1.35;color:var(--gold);margin-bottom:14px}
 .site-footer .foot-hours{font-size:15px;line-height:1.6;color:var(--ivory-70);margin-top:10px}
 .site-footer .foot-contact{font-size:15px;line-height:1.6;margin-top:10px}
 .site-footer .foot-contact a{display:inline-block;padding:13px 0;color:var(--ivory);text-underline-offset:3px}
@@ -347,46 +352,74 @@ body.menu-open .menu-toggle{display:none}
 <header class="noir page-intro" id="top">
   <div class="wrap">
     <h1 class="page-title">About Us</h1>
-    <p class="menu-lede">Inspired by the Caribbean. Defined by possibility.</p>
+    <p class="menu-lede">Rooted in the islands. Made in Los Angeles.</p>
   </div>
 </header>
 
-<!-- ============ OUR STORY ============ -->
+<!-- ============ OPENING ============ -->
 <section class="ivory about-sec" id="story" aria-labelledby="story-h">
   <div class="wrap pad">
     <h2 id="story-h" class="sr-only">Our story</h2>
-    <figure class="img-ph"><div class="img-ph-box"><span>Photo coming soon</span></div></figure>
-    <p>LUCIA is a modern Afro-Caribbean restaurant in Los Angeles, where familiar ingredients take unexpected forms and influences meet across the menu. Our cooking explores what Caribbean flavors can become through contemporary techniques and a willingness to look beyond convention.</p>
-    <p>Opened in 2025 in the Fairfax District, LUCIA brings that same spirit to the entire evening—from the food and cocktails to the design, hospitality and music.</p>
+    <figure class="img-ph"><div class="img-ph-box"><picture><source type="image/avif" srcset="../assets/about-room-1-400.avif 400w, ../assets/about-room-1-800.avif 800w, ../assets/about-room-1-1200.avif 1200w" sizes="(min-width:816px) 720px, calc(100vw - 40px)"><img src="../assets/about-room-1.webp" alt="LUCIA dining room with illuminated shell-shaped booths, green banquettes and mustard-yellow chairs set for dinner" loading="lazy" decoding="async" width="1200" height="900"></picture></div></figure>
+    <p>LUCIA opened on Fairfax Avenue in May 2025, founded by Sam Jordan. It was built to widen what Caribbean food means in this city, and to be a place where the cooking, the design, the music and the people carry equal weight. Pull one out and it is just dinner. Together they are the culture itself — the meal, the music and the memories.</p>
   </div>
 </section>
 
-<!-- ============ FAMILIAR FLAVORS ============ -->
-<section class="ivory about-sec" id="flavors" aria-labelledby="flavors-h">
+<!-- ============ ONE SEA, FORTY KITCHENS ============ -->
+<section class="ivory about-sec" id="one-sea" aria-labelledby="one-sea-h">
   <div class="wrap pad">
-    <h2 id="flavors-h">Familiar flavors, unexpected expressions</h2>
-    <p>The menu takes inspiration from the diversity of African and Caribbean cuisines. Tropical fruit, Scotch bonnet, fragrant herbs and rich, slow-cooked flavors meet ingredients and techniques from elsewhere, creating combinations that feel both recognizable and new.</p>
-    <p>The result is cooking with a point of view: layered, expressive and open to discovery. It is LUCIA's interpretation of Afro-Caribbean dining today.</p>
-    <p>Cocktails extend that approach, bringing fruit, herbs and spice into inventive combinations that hold their own at the bar and alongside the food.</p>
+    <h2 id="one-sea-h">One sea, forty kitchens</h2>
+    <p>The Caribbean is not a cuisine. It is a few hundred islands cooked into each other over four centuries by Indigenous, West African, Spanish, French, British, Indian and Chinese hands, and the result is more varied than most of its mainland neighbors.</p>
+    <blockquote>
+      <p>&ldquo;Each island has its own icons and techniques, and many share a through-line of African flavors and ingredients.&rdquo;</p>
+      <cite>Sam Jordan</cite>
+    </blockquote>
+    <p>That through-line is where we start. It is not where we stop.</p>
   </div>
 </section>
 
-<!-- ============ DESIGN ============ -->
-<section class="ivory about-sec" id="design" aria-labelledby="design-h">
+<!-- ============ WHAT WE COOK ============ -->
+<section class="ivory about-sec" id="what-we-cook" aria-labelledby="what-we-cook-h">
   <div class="wrap pad">
-    <h2 id="design-h">Design that sets the mood</h2>
-    <figure class="img-ph"><div class="img-ph-box"><span>Photo coming soon</span></div></figure>
-    <p>Sculptural details, intimate seating and warm light give LUCIA a character of its own. The setting is considered without feeling formal—a place for a dinner for two, a shared celebration or an evening that lasts longer than planned.</p>
-    <p>The space has earned international recognition, including Best Restaurant Design in the Americas, Best Surface Design and a Gold Key Award for upscale restaurant design. It has also been featured in Robb Report's selection of America's most beautiful restaurants.</p>
+    <h2 id="what-we-cook-h">What we cook</h2>
+    <p>A past&eacute;lon where the pasta sheets are plantain. Oxtail over coconut rice and peas. Jerk lamb shank on whipped sweet potato, brown butter and goat cheese. A whole fish roasted in green fig leaf with naranja agria and lime caviar. Black beans the way Havana makes them, fufu mash, yucca fries, peppa rice.</p>
+    <p>The kitchen works with what Southern California grows, which is most of what the islands grow, and treats technique as open while the flavors stay honest. Nothing here is a museum piece and nothing is a joke.</p>
   </div>
 </section>
 
-<!-- ============ THE EVENING ============ -->
+<!-- ============ BEHIND THE BAR ============ -->
+<section class="ivory about-sec" id="behind-the-bar" aria-labelledby="behind-the-bar-h">
+  <div class="wrap pad">
+    <h2 id="behind-the-bar-h">Behind the bar</h2>
+    <p>Eleven cocktails, built on the same logic. Pickled okra in a martini with lemongrass and thyme. Soursop in a paloma. Tamarind and mezcal with a Red Stripe alongside. Culantro in a gin and tonic. Taro in a sky juice. The reference is a Caribbean pantry rather than a tiki bar.</p>
+  </div>
+</section>
+
+<!-- ============ THE WELCOME ============ -->
+<section class="ivory about-sec" id="the-welcome" aria-labelledby="the-welcome-h">
+  <div class="wrap pad">
+    <h2 id="the-welcome-h">The welcome</h2>
+    <p>There are words on this menu you may not have read before. Dasheen. Culantro. Naranja agria. Ask us about any of them — it is the best part of the job.</p>
+    <p>Generous, fluent, no ceremony. Just good service.</p>
+  </div>
+</section>
+
+<!-- ============ THE ROOM ============ -->
+<section class="ivory about-sec" id="the-room" aria-labelledby="the-room-h">
+  <div class="wrap pad">
+    <h2 id="the-room-h">The room</h2>
+    <figure class="img-ph"><div class="img-ph-box"><picture><source type="image/avif" srcset="../assets/about-room-2-400.avif 400w, ../assets/about-room-2-800.avif 800w, ../assets/about-room-2-1200.avif 1200w" sizes="(min-width:816px) 720px, calc(100vw - 40px)"><img src="../assets/about-room-2.webp" alt="LUCIA dining room with red shell booths, round tables and the open kitchen in the background" loading="lazy" decoding="async" width="1200" height="900"></picture></div></figure>
+    <p>Alexis Readinger of Preen, Inc. designed it, and the arrival is deliberate. A gold snake handle, a mirrored chamber, and then the whole room at once. Shell-domed booths sit raised along the walls in plant-patterned velvet, so the best seats in the house are the ones that look out over everybody else. Emerald, coral, gold. The light stays low all night and the room is loud in the right way. Time Out called it the golden era of Atlantis — the lost empire, not the hotel.</p>
+    <p>It has won Best Restaurant Design in the Americas and Surface Interiors at the Restaurant &amp; Bar Design Awards, a Gold Key Award for upscale restaurant design, and a place on Robb Report&rsquo;s 21 most beautiful new restaurants. In June 2026 the Prix Versailles named it one of the sixteen most beautiful restaurants in the world, alongside rooms in Dubai, Hong Kong, Monaco and Cape Town.</p>
+    <p>The Los Angeles Times called it &ldquo;one of the most breathtaking rooms in the city.&rdquo;</p>
+  </div>
+</section>
+
+<!-- ============ DINNER IS THE BEGINNING ============ -->
 <section class="ivory about-sec" id="evening" aria-labelledby="evening-h">
   <div class="wrap pad">
     <h2 id="evening-h">Dinner is the beginning</h2>
-    <p>At LUCIA, the evening does not have to end with the last plate. Conversation continues over cocktails, music changes the mood, and the room takes on a different energy as the night unfolds.</p>
-    <p>Whether you come to explore the menu, celebrate with friends or settle in at the bar, thoughtful hospitality connects it all. The invitation is simple: arrive curious and make the evening your own.</p>
+    <p>The DJ starts at eight and plays what people actually want — R&amp;B classics and Afrobeats, late nineties and early two-thousands, records you know every word of. Wednesdays there is a live band. Thursdays the room gives itself over to Sobremesa. By ten the dining room is a different place than it was at six, which is the point. A grand room, run without any stiffness.</p>
   </div>
 </section>
 
@@ -404,6 +437,7 @@ body.menu-open .menu-toggle{display:none}
 <!-- ============ FOOTER (About Us only) ============ -->
 <footer class="site-footer noir">
   <div class="wrap">
+    <p class="foot-tagline">Lucia means light.</p>
     <p class="foot-addr">351 N Fairfax Ave, Los Angeles, CA 90036</p>
     <p class="foot-hours">Wed&ndash;Sun &middot; 6 PM&ndash;12 AM &middot; 21+ after 8 PM</p>
     <p class="foot-contact"><a href="tel:+12138000048">+1 213 800 0048</a> &middot; <a href="mailto:info@luciala.com">info@luciala.com</a> &middot; <a href="https://www.instagram.com/lucialosangeles/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in new tab)</span></a></p>
