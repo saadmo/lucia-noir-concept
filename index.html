@@ -299,7 +299,7 @@ body.menu-open .menu-toggle{display:none}
 /* Featured card: photo fills the card, text overlaid on the left, dots centred at the bottom of the card. */
 .taste-slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;overflow:hidden;display:flex;flex-direction:column;border-radius:16px;border:1px solid rgba(245,239,227,.16);aspect-ratio:4/5}
 .taste-slide picture{position:absolute;inset:0;display:block}
-.taste-slide img{display:block;width:100%;height:100%;object-fit:cover}
+.taste-slide img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--pos-m,center)}
 .taste-slide::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(8,6,4,.96) 0%,rgba(8,6,4,.94) 22%,rgba(8,6,4,.9) 34%,rgba(8,6,4,.72) 44%,transparent 54%)}
 .taste-slide-body{position:absolute;left:0;bottom:64px;max-width:min(85%,520px);padding:0 0 0 24px;display:flex;flex-direction:column;gap:10px;background:none;z-index:2}
 .taste-slide-body h3{font-family:var(--font-display);font-size:clamp(24px,6vw,40px);font-weight:400;line-height:1.05;text-wrap:balance;color:var(--ivory)}
@@ -605,10 +605,11 @@ body.menu-open .menu-toggle{display:none}
   .dish-figure{margin:0}
   .dish-figure img{aspect-ratio:4/4.4}
   .taste-carousel{display:block}
-  .taste-carousel{width:auto;margin-left:0}
+  .taste-carousel{width:auto;max-width:1100px;margin-inline:auto}
   .taste-track{gap:0;width:auto;margin-inline:0}
-  .taste-slide{flex:0 0 100%;border:1px solid rgba(245,239,227,.16);border-radius:16px;aspect-ratio:16/9;max-height:640px}
+  .taste-slide{flex:0 0 100%;border:1px solid rgba(245,239,227,.16);border-radius:16px;aspect-ratio:3/2}
   .taste-slide-body{padding:0 0 0 40px;max-width:min(52%,560px)}
+  .taste-slide img{object-position:var(--pos-d,var(--pos-m,center))}
   .taste-slide-body p{flex:none}
   #taste-status{display:none}
   .taste-spacer{display:none}
@@ -808,7 +809,7 @@ body.menu-open .menu-toggle{display:none}
       <div>
         <div class="about-press">
           <picture><source type="image/avif" srcset="assets/yelp-badge-240.avif 240w, assets/yelp-badge-480.avif 480w" sizes="170px"><img src="assets/yelp-badge.webp" alt="Yelp Best New Restaurants 2026 badge" loading="lazy" decoding="async" width="480" height="480"></picture>
-          <p>Yelp named LUCIA <strong>No. 19</strong> on its Best New Restaurants of 2026 list.</p>
+          <p>Yelp named LUCIA to its Best New Restaurants of 2026 list.</p>
         </div>
         <div class="about-body">
           <p>Dinner is where the night begins. You enter from Fairfax through a mirrored gold chamber, into a sensual and seductive space. Shell-domed booths sweep toward the ceiling. A bar lit like a stage, with sculptural forms soaring above it like palm fronds. Ivory, emerald, coral, low light. The kitchen cooks the Caribbean properly &mdash; jerk lamb shank, oxtail over coconut rice and peas, plantains three ways on one plate. At eight, the music comes up. Dinner has a soundtrack, and every night its own rhythm.</p>
@@ -824,7 +825,7 @@ body.menu-open .menu-toggle{display:none}
     <p class="sec-kicker" aria-hidden="true"><span>Taste</span></p>
     <div class="taste-grid">
       <figure class="dish-figure">
-        <picture><source type="image/avif" srcset="assets/dish-wagyu-patty-400.avif 400w, assets/dish-wagyu-patty-800.avif 800w, assets/dish-wagyu-patty-1200.avif 1200w" sizes="(min-width:1024px) 50vw, 100vw"><img src="assets/dish-wagyu-patty.webp" alt="Two golden Wagyu beef patties on a banana leaf with a bowl of mango calypso sauce, served at LUCIA" loading="lazy" decoding="async" width="1200" height="900" style="object-position:60% center"></picture>
+        <picture><source type="image/avif" srcset="assets/dish-wagyu-patty-400.avif 400w, assets/dish-wagyu-patty-800.avif 800w, assets/dish-wagyu-patty-1200.avif 1200w" sizes="(min-width:1024px) 50vw, 100vw"><img src="assets/dish-wagyu-patty.webp" alt="Two golden Wagyu beef patties on a banana leaf with a bowl of mango calypso sauce, served at LUCIA" loading="lazy" decoding="async" width="1200" height="900" style="--pos-m:60% center;--pos-d:60% center"></picture>
         <figcaption>Wagyu beef patties, served with mango calypso.</figcaption>
       </figure>
       <div class="taste-copy">
@@ -854,11 +855,11 @@ body.menu-open .menu-toggle{display:none}
           <p class="carousel-status" id="taste-status" aria-live="polite">Dish 1 of 5 &mdash; Wagyu Beef Patties</p>
         </div>
         <ul class="sig-list" aria-label="Signature dishes">
-          <li><picture><source type="image/avif" srcset="assets/dish-wagyu-patty-400.avif 400w, assets/dish-wagyu-patty-800.avif 800w, assets/dish-wagyu-patty-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-wagyu-patty.webp" alt="Two golden Wagyu beef patties on a banana leaf with a bowl of mango calypso sauce, served at LUCIA" loading="lazy" decoding="async" width="1200" height="900" style="object-position:60% center"></picture><span class="dish">Wagyu Beef Patties</span><p class="desc">Served with mango calypso.</p></li>
-          <li><picture><source type="image/avif" srcset="assets/dish-spicy-rum-pasta-400.avif 400w, assets/dish-spicy-rum-pasta-800.avif 800w, assets/dish-spicy-rum-pasta-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-spicy-rum-pasta.webp" alt="Spicy rum pasta in a tomato sauce with whipped ricotta and grated cheese in a fluted white bowl, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="object-position:center 60%"></picture><span class="dish">Spicy Rum Pasta</span><p class="desc">Rum, tomato, Calabrian chile, basil, whipped ricotta.</p></li>
-          <li><picture><source type="image/avif" srcset="assets/dish-grilled-branzino-400.avif 400w, assets/dish-grilled-branzino-800.avif 800w, assets/dish-grilled-branzino-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-grilled-branzino.webp" alt="Grilled branzino on a platter with green sauce, slaw and charred lemon halves, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="object-position:center 35%"></picture><span class="dish">Grilled Branzino</span><p class="desc"></p></li>
-          <li><picture><source type="image/avif" srcset="assets/dish-jerk-butter-burger-400.avif 400w, assets/dish-jerk-butter-burger-800.avif 800w, assets/dish-jerk-butter-burger-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-jerk-butter-burger.webp" alt="Jerk butter burger with melted cheese and cabbage pikliz on an orange plate, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="object-position:center 55%"></picture><span class="dish">Jerk Butter Burger</span><p class="desc">Jerk butter, Cooper Sharp American cheese, cabbage pikliz, potato bun.</p></li>
-          <li><picture><source type="image/avif" srcset="assets/dish-starfruit-guava-chow-400.avif 400w, assets/dish-starfruit-guava-chow-800.avif 800w, assets/dish-starfruit-guava-chow-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-starfruit-guava-chow.webp" alt="Starfruit and guava chow with shaved chayote, gooseberries and hearts of palm on a plate, served at LUCIA" loading="lazy" decoding="async" width="1200" height="800" style="object-position:35% center"></picture><span class="dish">Starfruit &amp; Guava Chow</span><p class="desc">Chayote, gooseberries, hearts of palm, marcona almonds.</p></li>
+          <li><picture><source type="image/avif" srcset="assets/dish-wagyu-patty-400.avif 400w, assets/dish-wagyu-patty-800.avif 800w, assets/dish-wagyu-patty-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-wagyu-patty.webp" alt="Two golden Wagyu beef patties on a banana leaf with a bowl of mango calypso sauce, served at LUCIA" loading="lazy" decoding="async" width="1200" height="900" style="--pos-m:60% center;--pos-d:60% center"></picture><span class="dish">Wagyu Beef Patties</span><p class="desc">Served with mango calypso.</p></li>
+          <li><picture><source type="image/avif" srcset="assets/dish-spicy-rum-pasta-400.avif 400w, assets/dish-spicy-rum-pasta-800.avif 800w, assets/dish-spicy-rum-pasta-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-spicy-rum-pasta.webp" alt="Spicy rum pasta in a tomato sauce with whipped ricotta and grated cheese in a fluted white bowl, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="--pos-m:center 60%;--pos-d:center 52%"></picture><span class="dish">Spicy Rum Pasta</span><p class="desc">Rum, tomato, Calabrian chile, basil, whipped ricotta.</p></li>
+          <li><picture><source type="image/avif" srcset="assets/dish-grilled-branzino-400.avif 400w, assets/dish-grilled-branzino-800.avif 800w, assets/dish-grilled-branzino-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-grilled-branzino.webp" alt="Grilled branzino on a platter with green sauce, slaw and charred lemon halves, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="--pos-m:center 35%;--pos-d:center 38%"></picture><span class="dish">Grilled Branzino</span><p class="desc"></p></li>
+          <li><picture><source type="image/avif" srcset="assets/dish-jerk-butter-burger-400.avif 400w, assets/dish-jerk-butter-burger-800.avif 800w, assets/dish-jerk-butter-burger-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-jerk-butter-burger.webp" alt="Jerk butter burger with melted cheese and cabbage pikliz on an orange plate, served at LUCIA" loading="lazy" decoding="async" width="1200" height="1800" style="--pos-m:center 55%;--pos-d:center 50%"></picture><span class="dish">Jerk Butter Burger</span><p class="desc">Jerk butter, Cooper Sharp American cheese, cabbage pikliz, potato bun.</p></li>
+          <li><picture><source type="image/avif" srcset="assets/dish-starfruit-guava-chow-400.avif 400w, assets/dish-starfruit-guava-chow-800.avif 800w, assets/dish-starfruit-guava-chow-1200.avif 1200w" sizes="(min-width:1024px) 720px, 100vw"><img src="assets/dish-starfruit-guava-chow.webp" alt="Starfruit and guava chow with shaved chayote, gooseberries and hearts of palm on a plate, served at LUCIA" loading="lazy" decoding="async" width="1200" height="800" style="--pos-m:35% center;--pos-d:35% center"></picture><span class="dish">Starfruit &amp; Guava Chow</span><p class="desc">Chayote, gooseberries, hearts of palm, marcona almonds.</p></li>
         </ul>
         <a class="textlink" href="menus/">See the full menu</a>
       </div>
@@ -987,7 +988,7 @@ body.menu-open .menu-toggle{display:none}
   <div class="wrap pad">
     <p class="sec-kicker" aria-hidden="true"><span>Private Dining</span></p>
     <h2 class="private-h" id="private-h">Host your night <em>at LUCIA.</em></h2>
-    <p class="private-lede">Private dinners, celebrations and full buyouts in one of the most photographed dining rooms in Los Angeles. Mondays and Tuesdays the room is yours alone.</p>
+    <p class="private-lede">Private dinners, celebrations and full buyouts in one of the most photographed dining rooms in Los Angeles. The Palm Room seats up to 25, adjoining rooms up to 45, and the full venue up to 200. Mondays and Tuesdays the room is yours alone. Food and beverage minimums vary by date, time, headcount and space; our events team will send a proposal with real numbers. Bringing a cake, or a bottle that means something? Tell the events team beforehand so we can have it ready and let you know the service fee.</p>
     <figure class="private-card">
       <picture><source type="image/avif" srcset="assets/private-event-400.avif 400w, assets/private-event-800.avif 800w, assets/private-event-1200.avif 1200w" sizes="(min-width:1024px) 100vw, 96vw"><img src="assets/private-event.webp" alt="Ms. Lauryn Hill performing with a microphone at LUCIA" loading="lazy" decoding="async" width="1200" height="676"></picture>
       <div class="private-card-body">
@@ -1060,7 +1061,7 @@ body.menu-open .menu-toggle{display:none}
     <span class="mark ebony">EBONY</span>
     <span class="mark eater">Eater<small>Opening Coverage</small></span>
     <span class="mark timeout">Time Out<small>Five stars</small></span>
-    <span class="mark yelp">yelp<small>#19 &middot; Best New Restaurants 2026</small></span>
+    <span class="mark yelp">yelp<small>Best New Restaurants 2026</small></span>
     <span class="mark gold">Gold Key<small>Winner &middot; 2025</small></span>
     <span class="mark rbda">RBDA<small>Overall Regional Winner &mdash; Americas</small></span>
   </div>
