@@ -506,6 +506,18 @@ body.menu-open .menu-toggle{display:none}
 .modal-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border:1px solid var(--ivory-30);border-radius:50%;background:transparent;color:var(--ivory);font-size:26px;line-height:1;cursor:pointer}
 .modal-close:hover{border-color:var(--ivory)}
 .modal-placeholder{border:1px dashed var(--ivory-30);border-radius:12px;padding:28px 18px;text-align:center;color:var(--ivory-70);font-size:14px;line-height:1.55;margin:0}
+.private-card-actions{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:6px}
+.private-card-actions .textlink{margin-top:0}
+.rooms-list{list-style:none;margin:0 0 8px;padding:0}
+.rooms-list li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:16px 0;border-top:1px solid rgba(245,239,227,.14)}
+.rooms-list li:first-child{border-top:0;padding-top:4px}
+.rooms-name{font-family:var(--font-display);font-weight:400;font-size:21px;line-height:1.2;color:var(--ivory)}
+.rooms-desc{display:block;font-family:var(--font-body,inherit);font-size:14px;line-height:1.55;color:var(--ivory-70);margin-top:4px;max-width:38ch}
+.rooms-cap{flex:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);text-align:right}
+.rooms-notes{list-style:none;margin:8px 0 24px;padding:16px 0 0;border-top:1px solid rgba(245,239,227,.14)}
+.rooms-notes li{position:relative;padding:0 0 10px 18px;font-size:15px;line-height:1.6;color:var(--ivory-70)}
+.rooms-notes li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.rooms-cta{margin-top:4px}
 /* Mockup of the Tripleseat lead form (stand-in until the real embed lands). */
 .mock-form label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--ivory-70);margin-bottom:14px}
 .mock-form input,.mock-form select,.mock-form textarea{display:block;width:100%;margin-top:6px;background:var(--noir-3);border:1px solid var(--ivory-30);border-radius:10px;color:var(--ivory);font-family:var(--font-body);font-size:15px;padding:13px 14px;min-height:48px}
@@ -993,8 +1005,12 @@ body.menu-open .menu-toggle{display:none}
       <picture><source type="image/avif" srcset="assets/private-event-400.avif 400w, assets/private-event-800.avif 800w, assets/private-event-1200.avif 1200w" sizes="(min-width:1024px) 100vw, 96vw"><img src="assets/private-event.webp" alt="Ms. Lauryn Hill performing with a microphone at LUCIA" loading="lazy" decoding="async" width="1200" height="676"></picture>
       <div class="private-card-body">
         <p class="private-card-cap"><span class="cap-k">Featured past private event</span>Ms. Lauryn Hill&rsquo;s BET Awards afterparty &mdash; live at LUCIA.</p>
-        <!-- Tripleseat inquiry form opens in a modal (see #private-modal) -->
-        <button type="button" class="textlink" data-private-modal-open>Plan your private events</button>
+        <div class="private-card-actions">
+          <!-- Tripleseat inquiry form opens in a modal (see #private-modal) -->
+          <button type="button" class="textlink" data-private-modal-open>Plan your private events</button>
+          <!-- Rooms, capacities and policies open in an overlay (see #rooms-modal) -->
+          <button type="button" class="textlink" data-rooms-modal-open>Learn more</button>
+        </div>
       </div>
     </figure>
   </div>
@@ -1096,6 +1112,36 @@ body.menu-open .menu-toggle{display:none}
      and paste it inside #tripleseat-embed below (add &inline_form=true for the
      mobile-friendly layout). The form renders there; submissions land in Tripleseat
      as leads. Remove the .modal-placeholder paragraph once the form renders. -->
+<div class="modal-backdrop" id="rooms-modal" hidden>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="rooms-modal-h">
+    <button type="button" class="modal-close" id="rooms-modal-close" aria-label="Close private dining details">&times;</button>
+    <h2 id="rooms-modal-h">A room for every kind of gathering.</h2>
+    <p class="modal-sub">Birthdays, brand launches, wrap parties, afterparties, a dinner for twenty that runs until one. Our events team builds the night around you.</p>
+    <ul class="rooms-list">
+      <li>
+        <span class="rooms-name">The Palm Room<span class="rooms-desc">Private dining, set back from the main room, for dinners, celebrations and special occasions.</span></span>
+        <span class="rooms-cap">Up to 25 guests</span>
+      </li>
+      <li>
+        <span class="rooms-name">Adjoining rooms<span class="rooms-desc">The Palm Room opened up for larger gatherings.</span></span>
+        <span class="rooms-cap">Up to 45 guests</span>
+      </li>
+      <li>
+        <span class="rooms-name">The Main Dining Room<span class="rooms-desc">Celebrations, receptions and brand activations under the arches, around the shell booths and the illuminated central bar.</span></span>
+      </li>
+      <li>
+        <span class="rooms-name">Full venue buyout<span class="rooms-desc">Exclusive access to LUCIA, entirely to yourself, shaped around your occasion.</span></span>
+        <span class="rooms-cap">Up to 200 guests</span>
+      </li>
+    </ul>
+    <ul class="rooms-notes">
+      <li>Mondays and Tuesdays, the whole place is available for private events only.</li>
+      <li>Food and beverage minimums depend on the date, the time, the headcount and the space. Our events team will send a proposal with real numbers.</li>
+      <li>Bringing a cake, or a bottle that means something? Tell the events team beforehand so we can have it ready and let you know the service fee.</li>
+    </ul>
+    <button type="button" class="textlink rooms-cta" data-private-modal-open>Plan your private events</button>
+  </div>
+</div>
 <div class="modal-backdrop" id="private-modal" hidden>
   <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="private-modal-h">
     <button type="button" class="modal-close" id="private-modal-close" aria-label="Close private events form">&times;</button>
@@ -1236,46 +1282,55 @@ body.menu-open .menu-toggle{display:none}
      the close button, or a backdrop click closes it; focus is trapped
      inside while open and returns to the trigger on close. The Tripleseat
      form renders inside #tripleseat-embed once its script is pasted there. */
-  var pModal = document.getElementById('private-modal'),
-      pClose = document.getElementById('private-modal-close'),
-      pLastTrigger = null;
-  function pFocusables(){
-    return Array.prototype.slice.call(pModal.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(function(el){
-      return el.offsetWidth > 0 || el.offsetHeight > 0 || el.getClientRects().length > 0;
+  function makeModal(modalId, closeId, openAttr){
+    var modal = document.getElementById(modalId),
+        closeBtn = document.getElementById(closeId),
+        lastTrigger = null;
+    function focusables(){
+      return Array.prototype.slice.call(modal.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(function(el){
+        return el.offsetWidth > 0 || el.offsetHeight > 0 || el.getClientRects().length > 0;
+      });
+    }
+    function open(trigger){
+      if (!modal) return;
+      lastTrigger = trigger || null;
+      if (toggle.getAttribute('aria-expanded') === 'true') setMenu(false, false);
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      if (closeBtn) closeBtn.focus();
+    }
+    function close(returnFocus){
+      if (!modal || modal.hidden) return;
+      modal.hidden = true;
+      document.body.style.overflow = '';
+      if (returnFocus !== false && lastTrigger) lastTrigger.focus();
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('[' + openAttr + ']'), function(btn){
+      btn.addEventListener('click', function(){
+        /* Opening one overlay from inside another closes the first. */
+        if (roomsModal && !roomsModal.isHidden() && modal !== roomsModal.el) roomsModal.close(false);
+        open(btn);
+      });
     });
+    if (closeBtn) closeBtn.addEventListener('click', function(){ close(true); });
+    if (modal) modal.addEventListener('click', function(e){ if (e.target === modal) close(true); });
+    document.addEventListener('keydown', function(e){
+      if (!modal || modal.hidden) return;
+      if (e.key === 'Escape'){ e.preventDefault(); close(true); return; }
+      if (e.key === 'Tab'){
+        var f = focusables(), first = f[0], last = f[f.length - 1];
+        if (!first || !last) return;
+        if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+      }
+    });
+    return { el: modal, open: open, close: close, isHidden: function(){ return !modal || modal.hidden; } };
   }
-  function openPrivateModal(trigger){
-    if (!pModal) return;
-    pLastTrigger = trigger || null;
-    if (toggle.getAttribute('aria-expanded') === 'true') setMenu(false, false);
-    pModal.hidden = false;
-    document.body.style.overflow = 'hidden';
-    if (pClose) pClose.focus();
-  }
-  function closePrivateModal(){
-    if (!pModal || pModal.hidden) return;
-    pModal.hidden = true;
-    document.body.style.overflow = '';
-    if (pLastTrigger) pLastTrigger.focus();
-  }
-  Array.prototype.forEach.call(document.querySelectorAll('[data-private-modal-open]'), function(btn){
-    btn.addEventListener('click', function(){ openPrivateModal(btn); });
-  });
+  var roomsModal = makeModal('rooms-modal', 'rooms-modal-close', 'data-rooms-modal-open');
+  var privateModal = makeModal('private-modal', 'private-modal-close', 'data-private-modal-open');
   /* Mock form only: stop the stand-in form from submitting anywhere. */
   var mockForm = document.getElementById('private-mock-form');
   if (mockForm) mockForm.addEventListener('submit', function(e){ e.preventDefault(); });
-  if (pClose) pClose.addEventListener('click', closePrivateModal);
-  if (pModal) pModal.addEventListener('click', function(e){ if (e.target === pModal) closePrivateModal(); });
-  document.addEventListener('keydown', function(e){
-    if (!pModal || pModal.hidden) return;
-    if (e.key === 'Escape'){ e.preventDefault(); closePrivateModal(); return; }
-    if (e.key === 'Tab'){
-      var f = pFocusables(), first = f[0], last = f[f.length - 1];
-      if (!first || !last) return;
-      if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
-    }
-  });
 
   /* "More" dropdown (desktop nav): opens on hover, click, or keyboard
      focus; Escape closes and returns focus to the button, outside click
