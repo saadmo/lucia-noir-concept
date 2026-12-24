@@ -480,7 +480,8 @@ body.menu-open .menu-toggle{display:none}
 .private-figure figcaption .cap-k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:6px;font-weight:600}
 .private-h{font-family:var(--font-display);font-weight:300;font-size:var(--t-display);line-height:.95;max-width:none;text-wrap:balance;margin-bottom:0}
 .private-h em{font-style:italic;color:var(--gold);display:block}
-.private-lede{margin:20px 0 32px;color:var(--ivory-70);max-width:var(--measure)}
+.private-lede{margin:20px 0 16px;color:var(--ivory-70);max-width:var(--measure)}
+.private-learn{display:inline-block;margin:0 0 32px;color:var(--ivory)}
 .private-cta{margin-top:28px}
 .private-cta .btn{width:100%;min-height:58px}
 .private-cta .textlink{margin-top:0}
@@ -506,8 +507,6 @@ body.menu-open .menu-toggle{display:none}
 .modal-close{position:absolute;top:14px;right:14px;width:44px;height:44px;border:1px solid var(--ivory-30);border-radius:50%;background:transparent;color:var(--ivory);font-size:26px;line-height:1;cursor:pointer}
 .modal-close:hover{border-color:var(--ivory)}
 .modal-placeholder{border:1px dashed var(--ivory-30);border-radius:12px;padding:28px 18px;text-align:center;color:var(--ivory-70);font-size:14px;line-height:1.55;margin:0}
-.private-card-actions{display:flex;flex-wrap:wrap;gap:14px 32px;margin-top:6px}
-.private-card-actions .textlink{margin-top:0}
 .rooms-list{list-style:none;margin:0 0 8px;padding:0}
 .rooms-list li{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:16px 0;border-top:1px solid rgba(245,239,227,.14)}
 .rooms-list li:first-child{border-top:0;padding-top:4px}
@@ -1001,16 +1000,14 @@ body.menu-open .menu-toggle{display:none}
     <p class="sec-kicker" aria-hidden="true"><span>Private Dining</span></p>
     <h2 class="private-h" id="private-h">Host your night <em>at LUCIA.</em></h2>
     <p class="private-lede">Private dinners, celebrations and full buyouts in one of the most photographed dining rooms in Los Angeles. Mondays and Tuesdays the room is yours alone.</p>
+    <!-- Rooms, capacities and policies open in an overlay (see #rooms-modal) -->
+    <button type="button" class="textlink private-learn" data-rooms-modal-open>Learn more</button>
     <figure class="private-card">
       <picture><source type="image/avif" srcset="assets/private-event-400.avif 400w, assets/private-event-800.avif 800w, assets/private-event-1200.avif 1200w" sizes="(min-width:1024px) 100vw, 96vw"><img src="assets/private-event.webp" alt="Ms. Lauryn Hill performing with a microphone at LUCIA" loading="lazy" decoding="async" width="1200" height="676"></picture>
       <div class="private-card-body">
         <p class="private-card-cap"><span class="cap-k">Featured past private event</span>Ms. Lauryn Hill&rsquo;s BET Awards afterparty &mdash; live at LUCIA.</p>
-        <div class="private-card-actions">
-          <!-- Tripleseat inquiry form opens in a modal (see #private-modal) -->
-          <button type="button" class="textlink" data-private-modal-open>Plan your private events</button>
-          <!-- Rooms, capacities and policies open in an overlay (see #rooms-modal) -->
-          <button type="button" class="textlink" data-rooms-modal-open>Learn more</button>
-        </div>
+        <!-- Tripleseat inquiry form opens in a modal (see #private-modal) -->
+        <button type="button" class="textlink" data-private-modal-open>Plan your private events</button>
       </div>
     </figure>
   </div>
