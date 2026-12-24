@@ -691,14 +691,6 @@ body.menu-open .menu-toggle{display:none}
 /* ============ PAGE FOOTER ============ */
 /* In the Press — static recognition row, right above the footer (after Visit). */
 .press-recog{padding:88px 20px;text-align:center;border-top:1px solid var(--line-d)}
-.contact-sec{border-top:1px solid var(--line-d)}
-.contact-sub{max-width:var(--measure);color:var(--ivory-70);margin:20px 0 40px}
-.contact-grid{display:grid;gap:28px}
-.contact-grid .label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:10px}
-.contact-grid p{margin:0;line-height:1.7}
-.contact-grid a{color:var(--ivory);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
-.contact-grid .textlink{display:inline-flex;align-items:center;min-height:44px;margin-top:0}
-@media (min-width:1024px){.contact-grid{grid-template-columns:1fr 1fr;gap:40px}}
 .press-recog h2{font-family:var(--font-display);font-weight:300;font-size:44px;line-height:1.1;color:var(--ivory)}
 .press-recog .row{display:flex;align-items:center;justify-content:center;gap:clamp(20px,2.6vw,44px);margin-top:56px;flex-wrap:wrap}
 .press-recog .press-explore{display:inline-block;margin-top:48px;color:var(--ivory)}
@@ -723,6 +715,11 @@ body.menu-open .menu-toggle{display:none}
 .site-footer .foot-actions{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
 .site-footer .foot-actions a{display:inline-block;padding:8px 0;min-height:44px;color:var(--ivory);text-underline-offset:3px}
 .site-footer .foot-actions a:last-child{grid-column:1/-1}
+.site-footer .foot-contact-label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:6px}
+.site-footer .foot-contact{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:center;margin-bottom:36px}
+.site-footer .foot-contact a,.site-footer .foot-contact .num{color:var(--ivory);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.site-footer .foot-contact .call-mobile{display:none}
+@media (max-width:1023px){.site-footer .foot-contact .call-desktop{display:none}.site-footer .foot-contact .call-mobile{display:inline-flex}}
 @media (max-width:1023px){
   .site-footer .foot-actions .al{display:none}
 }
@@ -1094,28 +1091,16 @@ body.menu-open .menu-toggle{display:none}
   <a class="textlink press-explore" href="press/">Explore Press &amp; Awards</a>
 </section>
 
-<section class="noir contact-sec" id="contact" aria-labelledby="contact-h" data-reveal>
-  <div class="wrap pad">
-    <p class="sec-kicker" aria-hidden="true"><span>Contact</span></p>
-    <h2 class="sec-h" id="contact-h">Get in touch.</h2>
-    <p class="contact-sub">Whether you&rsquo;re planning an evening at LUCIA, hosting a private event or exploring a creative collaboration, we&rsquo;d love to hear from you.</p>
-    <div class="contact-grid">
-      <div>
-        <span class="label">General, Press &amp; Partnerships</span>
-        <p><a href="mailto:info@luciala.com">info@luciala.com</a><br><a href="tel:+12138000048">(213) 800-0048</a></p>
-      </div>
-      <div>
-        <span class="label">Private Dining &amp; Events</span>
-        <p><a href="mailto:events@luciala.com">events@luciala.com</a><br><button type="button" class="textlink" data-private-modal-open>Inquire about an event</button></p>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
 <footer class="site-footer noir">
   <div class="wrap">
     <picture class="foot-logo"><source type="image/avif" srcset="assets/lucia-logo-gold-400.avif 400w, assets/lucia-logo-gold-720.avif 720w" sizes="156px"><img src="assets/lucia-logo-gold.webp" alt="LUCIA" loading="lazy" decoding="async" width="720" height="208"></picture>
+    <span class="foot-contact-label">General, Press &amp; Partnerships</span>
+    <div class="foot-contact">
+      <a href="mailto:info@luciala.com" aria-label="Email us at info@luciala.com">Email us</a>
+      <span class="num call-desktop">Call (213) 800-0048</span>
+      <a class="call-mobile" href="tel:+12138000048" aria-label="Call us at (213) 800-0048">Call us</a>
+    </div>
     <nav class="foot-actions" aria-label="Contact and information">
       <a href="https://www.instagram.com/lucialosangeles/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in new tab)</span></a>
       <a href="https://www.tiktok.com/@eatlucia" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in new tab)</span></a>
