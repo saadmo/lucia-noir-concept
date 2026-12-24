@@ -690,7 +690,15 @@ body.menu-open .menu-toggle{display:none}
 
 /* ============ PAGE FOOTER ============ */
 /* In the Press — static recognition row, right above the footer (after Visit). */
-.press-recog{padding:88px 20px;text-align:center}
+.press-recog{padding:88px 20px;text-align:center;border-top:1px solid var(--line-d)}
+.contact-sub{max-width:var(--measure);color:var(--ivory-70);margin:20px 0 40px}
+.contact-grid{display:grid;gap:28px}
+.contact-grid .label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--gold);margin-bottom:10px}
+.contact-grid p{margin:0;line-height:1.7}
+.contact-grid a{color:var(--ivory);text-underline-offset:3px;display:inline-block;padding:4px 0}
+.contact-social{margin-top:40px;padding-top:28px;border-top:1px solid var(--line-d);color:var(--ivory-70)}
+.contact-social a{color:var(--ivory);text-underline-offset:3px;display:inline-block;padding:4px 0}
+@media (min-width:1024px){.contact-grid{grid-template-columns:repeat(3,1fr);gap:40px}}
 .press-recog h2{font-family:var(--font-display);font-weight:300;font-size:44px;line-height:1.1;color:var(--ivory)}
 .press-recog .row{display:flex;align-items:center;justify-content:center;gap:clamp(20px,2.6vw,44px);margin-top:56px;flex-wrap:wrap}
 .press-recog .press-explore{display:inline-block;margin-top:48px;color:var(--ivory)}
@@ -1067,6 +1075,29 @@ body.menu-open .menu-toggle{display:none}
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="noir" id="contact" aria-labelledby="contact-h" data-reveal>
+  <div class="wrap pad">
+    <p class="sec-kicker" aria-hidden="true"><span>Contact</span></p>
+    <h2 class="sec-h" id="contact-h">Get in touch.</h2>
+    <p class="contact-sub">Whether you&rsquo;re planning an evening at LUCIA, hosting a private event or exploring a creative collaboration, we&rsquo;d love to hear from you.</p>
+    <div class="contact-grid">
+      <div>
+        <span class="label">General Inquiries &amp; Reservations</span>
+        <p><a href="mailto:info@luciala.com">info@luciala.com</a><br><a href="tel:+12138000048">(213) 800-0048</a></p>
+      </div>
+      <div>
+        <span class="label">Private Dining &amp; Events</span>
+        <p><a href="mailto:events@luciala.com">events@luciala.com</a><br><button type="button" class="textlink" data-private-modal-open>Inquire about an event</button></p>
+      </div>
+      <div>
+        <span class="label">Press, Partnerships &amp; Collaborations</span>
+        <p><a href="mailto:info@luciala.com">info@luciala.com</a></p>
+      </div>
+    </div>
+    <p class="contact-social">Discover the food, people, music and moments that bring LUCIA to life. <a href="https://www.instagram.com/lucialosangeles/" target="_blank" rel="noopener noreferrer">Instagram &mdash; @lucialosangeles<span class="sr-only"> (opens in new tab)</span></a> &middot; <a href="https://www.tiktok.com/@eatlucia" target="_blank" rel="noopener noreferrer">TikTok &mdash; @eatlucia<span class="sr-only"> (opens in new tab)</span></a></p>
   </div>
 </section>
 
