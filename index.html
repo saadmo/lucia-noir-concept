@@ -323,6 +323,7 @@ body.menu-open .menu-toggle{display:none}
 .room-note .label{display:block;color:var(--ivory-70);line-height:1.8;margin-bottom:20px;max-width:var(--measure);font-size:13px;letter-spacing:.12em}
 .room-desc{color:var(--ivory-70);font-size:17px;line-height:1.6;max-width:var(--measure)}
 .room-head .room-desc{margin-top:20px}
+.room-learn{margin-top:18px}
 .room-head{margin-bottom:32px}
 /* Accessible carousel: native swipe + buttons + dots + arrow keys + live region */
 .carousel{position:relative;overflow-x:clip;width:96vw;margin-left:calc(50% - 48vw)}
@@ -922,6 +923,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
       <div>
         <h2 class="room-title" id="room-h">The room, after dark.</h2>
         <p class="room-desc">Low light, tall arches, and five shell-domed booths you look out from rather than sit in. Time Out called it the golden era of Atlantis. The Prix Versailles named it one of the sixteen most beautiful restaurants in the world.</p>
+        <button type="button" class="textlink room-learn" data-rooms-modal-open>Learn more</button>
       </div>
     </div>
     <div class="carousel" id="room-carousel">
@@ -1037,8 +1039,6 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
     <h2 class="private-h" id="private-h">Make LUCIA <em>yours.</em></h2>
     <p class="private-lede">From intimate dinners and milestone celebrations to brand launches, corporate gatherings and afterparties, LUCIA offers a distinctive setting for occasions of every scale.</p>
     <p class="private-lede private-lede-2">Our events team works closely with each host to curate an experience around their vision, from bespoke menus and beverage selections to entertainment and the details that make an evening personal.</p>
-    <!-- Rooms, capacities and policies open in an overlay (see #rooms-modal) -->
-    <button type="button" class="textlink private-learn" data-rooms-modal-open>Learn more</button>
     <figure class="private-card">
       <picture><source type="image/avif" srcset="assets/private-event-400.avif 400w, assets/private-event-800.avif 800w, assets/private-event-1200.avif 1200w" sizes="(min-width:1024px) 100vw, 96vw"><img src="assets/private-event.webp" alt="Ms. Lauryn Hill performing with a microphone at LUCIA" loading="lazy" decoding="async" width="1200" height="676"></picture>
       <div class="private-card-body">
