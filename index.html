@@ -733,6 +733,23 @@ body.menu-open .menu-toggle{display:none}
   .site-footer .foot-actions .as{display:none}
   .site-footer .foot-actions a + a{border-left:1px solid var(--line-d);padding-left:28px}
 }
+footer.site-footer .foot-cols{display:grid;gap:0}
+footer.site-footer .foot-contact{margin-bottom:22px}
+footer.site-footer .foot-follow-label,footer.site-footer .foot-follow-line{display:none}
+footer.site-footer .foot-social{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-bottom:14px}
+footer.site-footer .foot-social a{display:inline-block;padding:8px 0;min-height:44px;color:var(--ivory);text-underline-offset:3px}
+footer.site-footer .foot-actions a:last-child{grid-column:auto}
+@media (min-width:1024px){
+  footer.site-footer .foot-cols{grid-template-columns:1fr 1fr;column-gap:64px}
+  footer.site-footer .foot-contact-block{grid-column:1;grid-row:1}
+  footer.site-footer .foot-follow-block{grid-column:2;grid-row:1/span 2}
+  footer.site-footer .foot-actions{grid-column:1;grid-row:2}
+  footer.site-footer .foot-contact{display:flex;margin-bottom:0;margin-right:0}
+  footer.site-footer .foot-follow-label{display:block}
+  footer.site-footer .foot-follow-line{display:block;color:var(--ivory-70);font-size:15px;line-height:1.6;margin:2px 0 8px;max-width:38ch}
+  footer.site-footer .foot-social{display:flex;gap:16px 32px;margin-bottom:0}
+  footer.site-footer .foot-social a{display:inline-flex;align-items:center;padding:0}
+}
 </style>
 <noscript><style>.menu-toggle{display:none}.events-carousel{display:none!important}.taste-carousel{display:none!important}.taste-grid .dish-figure{display:block!important}.taste-grid .sig-list{display:block!important}@media (min-width:1024px){.taste-grid{display:grid!important;grid-template-columns:1fr 1fr;gap:clamp(44px,6vw,96px);align-items:center}.events-layout{display:grid!important}}@media (max-width:1023px){.events-layout{display:block!important}}</style></noscript>
 </head>
@@ -1096,19 +1113,29 @@ body.menu-open .menu-toggle{display:none}
 <footer class="site-footer noir">
   <div class="wrap">
     <picture class="foot-logo"><source type="image/avif" srcset="assets/lucia-logo-gold-400.avif 400w, assets/lucia-logo-gold-720.avif 720w" sizes="156px"><img src="assets/lucia-logo-gold.webp" alt="LUCIA" loading="lazy" decoding="async" width="720" height="208"></picture>
-    <span class="foot-contact-label">General, Press &amp; Partnerships</span>
-    <div class="foot-contact">
-      <a href="mailto:info@luciala.com" aria-label="Email us at info@luciala.com">Email us</a>
-      <span class="num call-desktop">Call (213) 800-0048</span>
-      <a class="call-mobile" href="tel:+12138000048" aria-label="Call us at (213) 800-0048">Call us</a>
+    <div class="foot-cols">
+      <div class="foot-contact-block">
+        <span class="foot-contact-label">General, Press &amp; Partnerships</span>
+        <div class="foot-contact">
+          <a href="mailto:info@luciala.com" aria-label="Email us at info@luciala.com">Email us</a>
+          <span class="num call-desktop">Call (213) 800-0048</span>
+          <a class="call-mobile" href="tel:+12138000048" aria-label="Call us at (213) 800-0048">Call us</a>
+        </div>
+      </div>
+      <div class="foot-follow-block">
+        <span class="foot-contact-label foot-follow-label">Follow us</span>
+        <p class="foot-follow-line">Discover the food, people, music and moments that bring LUCIA to life.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/lucialosangeles/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in new tab)</span></a>
+          <a href="https://www.tiktok.com/@eatlucia" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in new tab)</span></a>
+        </div>
+      </div>
+      <nav class="foot-actions" aria-label="Information">
+        <a href="https://order.toasttab.com/egiftcards/lucia-349-north-fairfax-avenue" target="_blank" rel="noopener noreferrer">Gift cards<span class="sr-only"> (opens in new tab)</span></a>
+        <a href="info-policies/#accessibility-help">Accessibility help</a>
+        <a href="info-policies/">Info &amp; policies</a>
+      </nav>
     </div>
-    <nav class="foot-actions" aria-label="Contact and information">
-      <a href="https://www.instagram.com/lucialosangeles/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in new tab)</span></a>
-      <a href="https://www.tiktok.com/@eatlucia" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in new tab)</span></a>
-      <a href="https://order.toasttab.com/egiftcards/lucia-349-north-fairfax-avenue" target="_blank" rel="noopener noreferrer">Gift cards<span class="sr-only"> (opens in new tab)</span></a>
-      <a href="info-policies/#accessibility-help">Accessibility help</a>
-      <a href="info-policies/">Info &amp; policies</a>
-    </nav>
   </div>
 </footer>
 
