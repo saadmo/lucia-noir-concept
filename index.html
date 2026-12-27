@@ -7,8 +7,7 @@
 <meta name="theme-color" content="#0D0B08">
 <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preload" as="image" media="(max-width: 1023px)" href="assets/hero-shells-m-1600.avif" type="image/avif" imagesrcset="assets/hero-shells-m-400.avif 400w, assets/hero-shells-m-800.avif 800w, assets/hero-shells-m-1600.avif 1600w" imagesizes="100vw" fetchpriority="high">
-<link rel="preload" as="image" media="(min-width: 1024px)" href="assets/hero-shells-1600.avif" type="image/avif" imagesrcset="assets/hero-shells-400.avif 400w, assets/hero-shells-800.avif 800w, assets/hero-shells-1600.avif 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-sam-1365.webp" type="image/webp" imagesrcset="assets/hero-sam-400.webp 400w, assets/hero-sam-800.webp 800w, assets/hero-sam-1365.webp 1365w" imagesizes="100vw" fetchpriority="high">
 <title>LUCIA — Modern Caribbean Dining | Restaurant in Los Angeles</title>
 <meta name="description" content="A modern Caribbean restaurant on Fairfax Avenue. Island cooking, cocktails built from a Caribbean pantry, and a dining room that turns into a party. Dinner Wednesday to Sunday.">
 <link rel="canonical" href="https://lucia-noir-concept-saadmos-projects.vercel.app/">
@@ -156,8 +155,8 @@ button.textlink{background:transparent;border:0;padding:0;cursor:pointer;color:i
 .menu-close{position:absolute;top:18px;right:16px;width:48px;height:48px;border:1px solid var(--line-d);border-radius:50%;background:transparent;color:var(--ivory);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1}
 .menu-close:hover{border-color:var(--gold);color:var(--gold)}
 .mobile-menu ol{list-style:none;border-top:1px solid var(--line-d);margin-bottom:24px}
-.mobile-menu li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line-d);text-decoration:none;min-height:56px}
-.mobile-menu .name{font-family:var(--font-display);font-size:clamp(22px,6.5vw,32px);font-weight:300;line-height:1.1}
+.mobile-menu li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line-d);text-decoration:none;min-height:44px}
+.mobile-menu .name{font-family:var(--font-display);font-size:clamp(20px,5.5vw,26px);font-weight:300;line-height:1.1}
 .mobile-menu .arr{color:var(--ivory-50)}
 .mobile-menu a[aria-current="page"] .name{color:var(--gold)}
 .mobile-menu .btn{margin-top:auto;width:100%;min-height:60px;font-size:13px}
@@ -171,7 +170,7 @@ button.textlink{background:transparent;border:0;padding:0;cursor:pointer;color:i
 @media (max-height:860px){
 .mobile-menu{padding:80px 20px 28px}
 .mobile-menu ol{margin-bottom:12px}
-.mobile-menu li a{padding:11px 0;min-height:50px}
+.mobile-menu li a{padding:8px 0;min-height:44px}
 .menu-visit{padding:16px 0 14px}
 .menu-visit-label{margin-bottom:8px}
 .menu-visit-row{font-size:13px;padding:13px 0}
@@ -193,7 +192,7 @@ body.menu-open .menu-toggle{display:none}
    CTA sits in the thumb-friendly lower zone. */
 .hero{position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:var(--noir-3);min-height:100svh}
 .hero-media{position:absolute;inset:0}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 32%}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 55%}
 .hero-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,16,8,0) 0%,rgba(26,16,8,0) 68%,rgba(26,16,8,.45) 100%)}
 @media (max-height:700px){.hero-scrim{background:linear-gradient(to bottom,rgba(26,16,8,0) 0%,rgba(26,16,8,0) 60%,rgba(26,16,8,.45) 100%)}}
 /* One scrim on all viewports — it passes 4.5:1 for the hero text on mobile and desktop */
@@ -213,7 +212,7 @@ body.menu-open .menu-toggle{display:none}
 .hero-scroll{position:absolute;z-index:2;left:50%;bottom:18px;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;color:var(--ivory-70)}
 .hero-scroll::after{content:"";width:1px;height:28px;background:linear-gradient(var(--gold),transparent)}
 /* Mobile: scroll cue sits in flow under View menus */
-@media (max-width:1023px){.hero-scroll{position:static;left:auto;bottom:auto;transform:none;margin-top:0}.hero-scroll::after{height:24px}.hero-scroll span{display:none}.hero-media img{object-position:100% 40%}}
+@media (max-width:1023px){.hero-scroll{position:static;left:auto;bottom:auto;transform:none;margin-top:0}.hero-scroll::after{height:24px}.hero-scroll span{display:none}.hero-media img{object-position:center 45%}}
 
 /* ============ MOTION (restrained; disabled under reduced-motion) ============ */
 @media (prefers-reduced-motion: no-preference){
@@ -807,6 +806,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
     <li><a href="menus/"><span class="name">Menus</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
     <li><a href="about/"><span class="name">About Us</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
     <li><a href="info-policies/"><span class="name">Info &amp; Policies</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
+    <li><a href="#private-events"><span class="name">Private Events</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
     <li><a href="#visit"><span class="name">Visit</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
     <li><a href="https://order.toasttab.com/egiftcards/lucia-349-north-fairfax-avenue" target="_blank" rel="noopener noreferrer"><span class="name">Gift cards</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
     <li><a href="press/"><span class="name">Press</span><span class="arr" aria-hidden="true">&rarr;</span></a></li>
@@ -819,8 +819,6 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
     <a class="menu-visit-row dim" href="info-policies/#dress-code"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4 4 7l2 3 2-1v11h8V9l2 1 2-3-4.5-3a3 3 0 0 1-7 0z"/></svg><span>Elegant, stylish attire</span></a>
   </div>
   <a class="btn btn-red" href="https://resy.com/cities/los-angeles-ca/venues/lucia-ca" target="_blank" rel="noopener noreferrer">Reserve a table<span class="sr-only"> (opens in new tab)</span></a>
-  <!-- Tripleseat inquiry form opens in a modal (see #private-modal) -->
-  <button type="button" class="textlink" data-private-modal-open>Plan a private event</button>
 </div>
 
 <noscript>
@@ -841,7 +839,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
   <div class="hero-media">
-    <picture><source media="(max-width: 1023px)" type="image/avif" srcset="assets/hero-shells-m-400.avif 400w, assets/hero-shells-m-800.avif 800w, assets/hero-shells-m-1600.avif 1600w" sizes="100vw"><source type="image/avif" srcset="assets/hero-shells-400.avif 400w, assets/hero-shells-800.avif 800w, assets/hero-shells-1600.avif 1600w" sizes="100vw"><img loading="eager" src="assets/hero-shells-1600.webp" srcset="assets/hero-shells-m-1600.webp 800w, assets/hero-shells-1600.webp 1600w" sizes="(max-width: 1023px) 100vw, 1600px" alt="LUCIA dining room with glowing shell arches, red banquettes, and bar" fetchpriority="high" decoding="async" width="1600" height="1200"></picture>
+    <picture><source media="(max-width: 1023px)" type="image/webp" srcset="assets/hero-sam-m-400.webp 400w, assets/hero-sam-m-800.webp 800w, assets/hero-sam-m-1365.webp 1365w" sizes="100vw"><source type="image/webp" srcset="assets/hero-sam-400.webp 400w, assets/hero-sam-800.webp 800w, assets/hero-sam-1365.webp 1365w" sizes="100vw"><img loading="eager" src="assets/hero-sam-1365.webp" alt="LUCIA dishes across a wooden table in front of a green palm-patterned banquette" fetchpriority="high" decoding="async" width="1365" height="2048"></picture>
   </div>
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="hero-inner">
@@ -941,12 +939,12 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
           <figcaption><span class="n">01</span><span class="t">The entrance</span></figcaption>
         </figure>
         <figure class="slide">
-          <picture><source type="image/avif" srcset="assets/room-interior-400.avif 400w, assets/room-interior-800.avif 800w, assets/room-interior-1200.avif 1200w" sizes="100vw"><img src="assets/room-interior.webp" alt="LUCIA's dining room with white ribbed arches, red banquettes, and set tables" loading="lazy" decoding="async" width="1200" height="900"></picture>
+          <picture><source type="image/webp" srcset="assets/room-dining-400.webp 400w, assets/room-dining-800.webp 800w, assets/room-dining-1200.webp 1200w" sizes="100vw"><img src="assets/room-dining.webp" alt="The main dining room at LUCIA" loading="lazy" decoding="async" width="1200" height="900"></picture>
           <figcaption><span class="n">02</span><span class="t">The dining room</span></figcaption>
         </figure>
         <figure class="slide">
-          <picture><source type="image/avif" srcset="assets/room-banquette-400.avif 400w, assets/room-banquette-800.avif 800w, assets/room-banquette-1200.avif 1200w" sizes="100vw"><img src="assets/room-banquette.webp" alt="Wide view of LUCIA's dining room with glowing white arches and red banquettes around set tables" loading="lazy" decoding="async" width="1200" height="800"></picture>
-          <figcaption><span class="n">03</span><span class="t">The banquette</span></figcaption>
+          <picture><source type="image/webp" srcset="assets/room-palm-400.webp 400w, assets/room-palm-800.webp 800w, assets/room-palm-1200.webp 1200w" sizes="100vw"><img src="assets/room-palm.webp" alt="The Palm Room at LUCIA with green palm-patterned banquettes, gold chairs and sculptural arches" loading="lazy" decoding="async" width="1200" height="900"></picture>
+          <figcaption><span class="n">03</span><span class="t">Palm Room</span></figcaption>
         </figure>
         <figure class="slide">
           <picture><source type="image/avif" srcset="assets/room-bar-400.avif 400w, assets/room-bar-800.avif 800w, assets/room-bar-1200.avif 1200w" sizes="100vw"><img src="assets/room-bar.webp" alt="LUCIA's bar with sculptural white ceiling forms, backlit bottles, and gold bar stools" loading="lazy" decoding="async" width="1200" height="800"></picture>
@@ -967,12 +965,12 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
           <figcaption><span class="n">01</span><span class="t">The entrance</span></figcaption>
         </figure>
         <figure class="room-strip-item">
-          <picture><source type="image/avif" srcset="assets/room-interior-400.avif 400w, assets/room-interior-800.avif 800w, assets/room-interior-1200.avif 1200w" sizes="520px"><img src="assets/room-interior.webp" alt="LUCIA's dining room with white ribbed arches, red banquettes, and set tables" loading="lazy" decoding="async" width="1200" height="900"></picture>
+          <picture><source type="image/webp" srcset="assets/room-dining-400.webp 400w, assets/room-dining-800.webp 800w, assets/room-dining-1200.webp 1200w" sizes="100vw"><img src="assets/room-dining.webp" alt="The main dining room at LUCIA" loading="lazy" decoding="async" width="1200" height="900"></picture>
           <figcaption><span class="n">02</span><span class="t">The dining room</span></figcaption>
         </figure>
         <figure class="room-strip-item">
-          <picture><source type="image/avif" srcset="assets/room-banquette-400.avif 400w, assets/room-banquette-800.avif 800w, assets/room-banquette-1200.avif 1200w" sizes="520px"><img src="assets/room-banquette.webp" alt="Wide view of LUCIA's dining room with glowing white arches and red banquettes around set tables" loading="lazy" decoding="async" width="1200" height="800"></picture>
-          <figcaption><span class="n">03</span><span class="t">The banquette</span></figcaption>
+          <picture><source type="image/webp" srcset="assets/room-palm-400.webp 400w, assets/room-palm-800.webp 800w, assets/room-palm-1200.webp 1200w" sizes="100vw"><img src="assets/room-palm.webp" alt="The Palm Room at LUCIA with green palm-patterned banquettes, gold chairs and sculptural arches" loading="lazy" decoding="async" width="1200" height="900"></picture>
+          <figcaption><span class="n">03</span><span class="t">Palm Room</span></figcaption>
         </figure>
         <figure class="room-strip-item">
           <picture><source type="image/avif" srcset="assets/room-bar-400.avif 400w, assets/room-bar-800.avif 800w, assets/room-bar-1200.avif 1200w" sizes="520px"><img src="assets/room-bar.webp" alt="LUCIA's bar with sculptural white ceiling forms, backlit bottles, and gold bar stools" loading="lazy" decoding="async" width="1200" height="800"></picture>
@@ -997,6 +995,10 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <picture><source type="image/avif" srcset="assets/events-live-400.avif 400w, assets/events-live-800.avif 800w, assets/events-live-1200.avif 1200w" sizes="(min-width:1024px) 50vw, 100vw"><img src="assets/events-live.webp" alt="A packed, red-lit night in the dining room, guests dancing beneath the glowing arches" loading="lazy" decoding="async" width="1200" height="800"></picture>
       </figure>
       <div class="event-cards">
+        <article class="event-card" data-photo="dj">
+          <h3>DJs every night</h3>
+          <p>Every night we are open. A DJ in the room every night we are open.</p>
+        </article>
         <article class="event-card" data-photo="matthew-grant">
           <h3>Live at LUCIA</h3>
           <p>Wednesdays. An intimate evening of live R&amp;B and soul, featuring some of Los Angeles&rsquo; most compelling musical talent. Settle in for dinner as the sounds of a live performance fill the room.</p>
@@ -1031,7 +1033,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <button class="car-arrow" id="events-prev" type="button" aria-label="Previous event">&larr;</button>
         <button class="car-arrow" id="events-next" type="button" aria-label="Next event">&rarr;</button>
       </div>
-      <p class="carousel-status" id="events-status" aria-live="polite">Event 1 of 2 &mdash; Live at LUCIA</p>
+      <p class="carousel-status" id="events-status" aria-live="polite">Event 1 of 3 &mdash; DJs every night</p>
   </div>
 </section>
 
@@ -1535,7 +1537,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         next = document.getElementById('room-next'),
         status = document.getElementById('room-status'),
         idx = 0, raf = 0;
-    var captions = ['The entrance', 'The dining room', 'The banquette', 'The bar'];
+    var captions = ['The entrance', 'The dining room', 'Palm Room', 'The bar'];
     var dots = slides.map(function(s, k){
       var b = document.createElement('button');
       b.type = 'button';
