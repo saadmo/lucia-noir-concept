@@ -689,6 +689,14 @@ body.menu-open .menu-toggle{display:none}
 /* ============ VISIT HEADING ============ */
 #visit .sec-h{margin-bottom:32px}
 
+
+.contact-grid{display:grid;gap:28px;margin-top:36px}
+@media(min-width:1024px){.contact-grid{grid-template-columns:repeat(4,1fr)}}
+.contact-label{font-family:var(--font-label);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);margin-bottom:12px}
+.contact-item p{font-size:16px;line-height:1.6}
+.contact-item a{display:inline-block;min-height:44px;padding:8px 0;color:inherit;text-underline-offset:3px}
+.contact-lede{font-size:18px;line-height:1.6;max-width:640px;margin-top:20px}
+
 /* ============ PAGE FOOTER ============ */
 /* In the Press — static recognition row, right above the footer (after Visit). */
 .press-recog{padding:88px 20px;text-align:center;border-top:1px solid var(--line-d)}
@@ -859,8 +867,6 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <div class="about-body">
           <p>LUCIA is a modern Caribbean restaurant in Los Angeles celebrating the extraordinary diversity of Caribbean cuisine through contemporary culinary expression.</p>
           <p>Rooted in tradition and inspired by the world, LUCIA brings together imaginative cooking, genuine hospitality and the unmistakable energy of a night in Los Angeles.</p>
-          <p class="about-bold">Rooted in tradition. Unbound by convention.</p>
-          <p>Our culinary team explores the possibilities of Caribbean cuisine, reimagining familiar ingredients and traditional flavors through contemporary techniques, unexpected combinations and global influences.</p>
         </div>
       </div>
     </div>
@@ -877,8 +883,9 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <figcaption>Wagyu beef patties, served with mango calypso.</figcaption>
       </figure>
       <div class="taste-copy">
-        <h2 class="taste-h" id="taste-h">Bright heat, <em>slow cooking.</em></h2>
-        <p class="taste-desc">The cooking leans bright and hot &mdash; citrus and Scotch bonnet up front, slow-cooked meats and brown butter underneath. Our cocktail program draws on the fruits, botanicals and spices of the Caribbean.</p>
+        <h2 class="taste-h" id="taste-h">Rooted in tradition. <em>Unbound by convention.</em></h2>
+        <p class="taste-desc">Our culinary team explores the possibilities of Caribbean cuisine, reimagining familiar ingredients and traditional flavors through contemporary techniques, unexpected combinations and global influences.</p>
+        <p class="taste-desc">Our cocktail program shares the kitchen&rsquo;s spirit of exploration, drawing on the fruits, botanicals and spices of the Caribbean to create distinctive interpretations of classic and contemporary cocktails.</p>
         <!-- ============ TASTE — CAROUSEL ============
              Swipe + dots on mobile (Variant A, no arrows); arrows + dots on
              desktop. The slides are built by JavaScript from the signature
@@ -918,11 +925,12 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
 <!-- ============ THE ROOM ============ -->
 <section class="noir" id="room" aria-labelledby="room-h" data-reveal>
   <div class="wrap pad">
-    <p class="sec-kicker" aria-hidden="true"><span>The Room</span></p>
+    <p class="sec-kicker" aria-hidden="true"><span>The Space</span></p>
     <div class="room-head">
       <div>
-        <h2 class="room-title" id="room-h">The room, after dark.</h2>
-        <p class="room-desc">Low light, tall arches, and five shell-domed booths you look out from rather than sit in. Time Out called it the golden era of Atlantis. The Prix Versailles named it one of the sixteen most beautiful restaurants in the world.</p>
+        <h2 class="room-title" id="room-h">The space</h2>
+        <p class="room-desc">Designed by Preen, Inc., LUCIA&rsquo;s interiors draw inspiration from the natural beauty of the Caribbean. Sculptural arches, intimate shell booths and a sweeping illuminated bar create a setting that feels both transportive and distinctly Los Angeles.</p>
+        <p class="room-desc">LUCIA has received international recognition for its design, including Most Beautiful Restaurant in the World 2026 by the Prix Versailles, Best Restaurant Design in the Americas, and a Gold Key Award, along with features in <em>Robb Report&rsquo;s</em> most beautiful new restaurants.</p>
         <button type="button" class="textlink room-learn" data-rooms-modal-open>Learn more</button>
       </div>
     </div>
@@ -983,7 +991,6 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
   <div class="wrap pad">
     <p class="sec-kicker" aria-hidden="true"><span>What&rsquo;s On</span></p>
     <h2 class="sec-h" id="events-h">What&rsquo;s on</h2>
-    <p class="events-intro">Live R&amp;B on Wednesdays. Sobremesa on Thursdays. A DJ in the room every night we are open.</p>
     <!-- No booking buttons on event cards — booking lives in the header and sticky bar -->
     <div class="events-layout">
       <figure class="events-figure">
@@ -997,10 +1004,6 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <article class="event-card" data-photo="sobremesa">
           <h3 lang="es">Sobremesa</h3>
           <p>Thursdays. <em lang="es">Sobremesa</em> is the Spanish tradition of lingering at the table long after a meal has ended. Our Thursday evening celebration brings that tradition to life through shared plates, music, dancing and good company, with sounds by Am&iacute;stad and Vag&oacute; + Friends.</p>
-        </article>
-        <article class="event-card" data-photo="dj-decks">
-          <h3>The DJ starts at eight</h3>
-          <p>Every night we are open, the finest local DJ talent takes the room from dinner into the rest of the evening. R&amp;B classics, Afrobeats, late nineties and early two-thousands.</p>
         </article>
       </div>
     </div>
@@ -1028,7 +1031,7 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
         <button class="car-arrow" id="events-prev" type="button" aria-label="Previous event">&larr;</button>
         <button class="car-arrow" id="events-next" type="button" aria-label="Next event">&rarr;</button>
       </div>
-      <p class="carousel-status" id="events-status" aria-live="polite">Event 1 of 3 &mdash; Live at LUCIA</p>
+      <p class="carousel-status" id="events-status" aria-live="polite">Event 1 of 2 &mdash; Live at LUCIA</p>
   </div>
 </section>
 
@@ -1116,6 +1119,33 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
     <span class="mark rbda">RBDA<small>Overall Regional Winner &mdash; Americas</small></span>
   </div>
   <a class="textlink press-explore" href="press/">Explore Press &amp; Awards</a>
+</section>
+
+
+<section class="ivory" id="contact" aria-labelledby="contact-h" data-reveal>
+  <div class="wrap pad">
+    <p class="sec-kicker" aria-hidden="true"><span>Contact Us</span></p>
+    <h2 class="sec-h" id="contact-h">Get in touch.</h2>
+    <p class="contact-lede">Whether you&rsquo;re planning an evening at LUCIA, hosting a private event or exploring a creative collaboration, we&rsquo;d love to hear from you.</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <p class="contact-label">General Inquiries &amp; Reservations</p>
+        <p><a href="mailto:info@luciala.com">info@luciala.com</a><br><a href="tel:+12138000048">(213) 800-0048</a></p>
+      </div>
+      <div class="contact-item">
+        <p class="contact-label">Private Dining &amp; Events</p>
+        <p><a href="mailto:events@luciala.com">events@luciala.com</a><br><button type="button" class="textlink" data-private-modal-open>Inquire about an event &rarr;</button></p>
+      </div>
+      <div class="contact-item">
+        <p class="contact-label">Press, Partnerships &amp; Collaborations</p>
+        <p><a href="mailto:info@luciala.com">info@luciala.com</a></p>
+      </div>
+      <div class="contact-item">
+        <p class="contact-label">Visit Us</p>
+        <p>351 N Fairfax Avenue<br>Los Angeles, CA 90036<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=LUCIA+351+N+Fairfax+Ave+Los+Angeles+CA+90036" target="_blank" rel="noopener noreferrer">Get directions &rarr;<span class="sr-only"> (opens in new tab)</span></a></p>
+      </div>
+    </div>
+  </div>
 </section>
 
 </main>
