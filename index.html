@@ -1890,5 +1890,12 @@ footer.site-footer .foot-actions a:last-child{grid-column:auto}
 
 })();
 </script>
+<style>#cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:1400;background:#111;color:#fff;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px}#cookie-bar p{flex:1;margin:0;font-size:13px;line-height:1.45;text-transform:uppercase}#cookie-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px}#cookie-accept{flex:none;background:transparent;border:2px solid #fff;color:#fff;border-radius:999px;min-height:48px;padding:12px 22px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;white-space:nowrap}#cookie-close{flex:none;background:transparent;border:0;color:#fff;font-size:22px;min-width:36px;min-height:44px;cursor:pointer}@media(max-width:640px){#cookie-bar{gap:10px;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px))}#cookie-bar p{font-size:11px;line-height:1.4}#cookie-accept{min-height:44px;padding:10px 14px;font-size:11px}}</style>
+<div id="cookie-bar" role="region" aria-label="Cookies">
+<p>This website uses cookies to ensure you get the best experience. <a href="https://www.luciala.com/privacy-policy">Privacy Policy</a></p>
+<button type="button" id="cookie-accept">Accept Cookies</button>
+<button type="button" id="cookie-close" aria-label="Close">&times;</button>
+</div>
+<script>(function(){var b=document.getElementById('cookie-bar');if(!b)return;try{if(localStorage.getItem('lucia-cookies-accepted')){b.remove();return}}catch(e){}function d(){try{localStorage.setItem('lucia-cookies-accepted','1')}catch(e){}b.remove()}document.getElementById('cookie-accept').addEventListener('click',d);document.getElementById('cookie-close').addEventListener('click',d)})();</script>
 </body>
 </html>
