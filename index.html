@@ -150,13 +150,13 @@ button.textlink{background:transparent;border:0;padding:0;cursor:pointer;color:i
 /* Mobile menu: modal dialog — focus moves in, Escape closes, focus returns,
    background inert, never taller than the viewport, internally scrollable.
    Reserve stays visible inside the open menu. */
-.mobile-menu{position:fixed;inset:0;z-index:1500;height:100vh;height:100dvh;background:#080604;color:var(--ivory);padding:56px 20px 14px;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .3s var(--ease),visibility 0s linear .3s}
+.mobile-menu{position:fixed;inset:0;z-index:1500;height:100vh;height:100dvh;background:#080604;color:var(--ivory);padding:48px 20px 10px;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;transition:opacity .3s var(--ease),visibility 0s linear .3s}
 .mobile-menu.open{opacity:1;visibility:visible;transition:opacity .3s var(--ease),visibility 0s}
 .menu-close{position:absolute;top:18px;right:16px;width:48px;height:48px;border:1px solid var(--line-d);border-radius:50%;background:transparent;color:var(--ivory);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:26px;line-height:1}
 .menu-close:hover{border-color:var(--gold);color:var(--gold)}
 .mobile-menu ol{list-style:none;border-top:1px solid var(--line-d);margin-bottom:8px}
 .mobile-menu li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:2px 0;border-bottom:1px solid var(--line-d);text-decoration:none;min-height:34px}
-.mobile-menu .name{font-family:var(--font-display);font-size:18px;font-weight:300;line-height:1.1}
+.mobile-menu .name{font-family:var(--font-display);font-size:24px;font-weight:300;line-height:1.1}
 .mobile-menu .arr{color:var(--ivory-50)}
 .mobile-menu a[aria-current="page"] .name{color:var(--gold)}
 .mobile-menu .btn{margin-top:8px;width:100%;min-height:48px;font-size:13px}
@@ -170,7 +170,7 @@ button.textlink{background:transparent;border:0;padding:0;cursor:pointer;color:i
 @media (max-height:860px){
 .mobile-menu{padding:80px 20px 28px}
 .mobile-menu ol{margin-bottom:6px}
-.mobile-menu li a{padding:6px 0;min-height:40px}
+.mobile-menu li a{padding:8px 0;min-height:44px}
 .menu-visit{padding:8px 0 8px}
 .menu-visit-label{margin-bottom:8px}
 .menu-visit-row{font-size:12px;padding:3px 0;line-height:1.35}
@@ -196,7 +196,7 @@ body.menu-open .menu-toggle{display:none}
 .hero-scrim{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,6,4,.82) 0%,rgba(8,6,4,.55) 12%,rgba(8,6,4,0) 32%,rgba(26,16,8,0) 68%,rgba(26,16,8,.45) 100%)}
 @media (max-height:700px){.hero-scrim{background:linear-gradient(to bottom,rgba(26,16,8,0) 0%,rgba(26,16,8,0) 60%,rgba(26,16,8,.45) 100%)}}
 /* One scrim on all viewports — it passes 4.5:1 for the hero text on mobile and desktop */
-.hero-inner{position:relative;z-index:2;text-align:center;padding:56px 20px 14px;width:100%;max-width:1000px}
+.hero-inner{position:relative;z-index:2;text-align:center;padding:48px 20px 10px;width:100%;max-width:1000px}
 .hero .kicker{justify-content:center;color:var(--ivory)}
 .hero .kicker .label{white-space:nowrap}
 @media (max-width:380px){.hero .kicker .label{font-size:11px;letter-spacing:.1em}.hero .kicker::before,.hero .kicker::after{display:none}}
